@@ -4,7 +4,7 @@
 
 @section('content')
 <!-- Hero -->
-<section class="relative bg-cover bg-center h-[80vh] flex items-center justify-center" style="background-image: url('pp.jpg');">
+<section class="relative bg-cover bg-center h-[80vh] flex items-center justify-center" style="background-image: url('https://i.pinimg.com/1200x/00/b3/ac/00b3ac3f09c303d2d7ba8dd004cd20be.jpg');">
   <div class="absolute inset-0 bg-black opacity-60"></div>
   <div class="relative z-10 text-center text-white max-w-xl px-4">
     <h1 class="text-3xl md:text-4xl font-semibold mb-4">Welcome to Library App</h1>
@@ -34,22 +34,22 @@
     <div class="bg-gray-100 rounded-lg shadow-md p-4 text-center">
       <img src="deetectivconan.jpg" alt="Madilog" class="w-32 h-44 object-cover mx-auto rounded" />
       <h3 class="mt-4 font-medium text-gray-700">Detective Conan</h3>
-      <h5 class="mt-4 font-small text-gray-700">By : Tegar</h5>
+      <h5 class="mt-4 font-small text-gray-700">By : Fajar</h5>
     </div>
     <div class="bg-gray-100 rounded-lg shadow-md p-4 text-center">
       <img src="dragonball.jpg" alt="Book 2" class="w-32 h-44 object-cover mx-auto rounded" />
       <h3 class="mt-4 font-medium text-gray-700">Dragon Ball</h3>
-      <h5 class="mt-4 font-small text-gray-700">by : Atta</h5>
+      <h5 class="mt-4 font-small text-gray-700">by : Farel</h5>
     </div>
     <div class="bg-gray-100 rounded-lg shadow-md p-4 text-center">
       <img src="novel.jpg" alt="Book 3" class="w-32 h-44 object-cover mx-auto rounded" />
       <h3 class="mt-4 font-medium text-gray-700">Novel</h3>
-      <h5 class="mt-4 font-small text-gray-700">by : Gopeks</h5>
+      <h5 class="mt-4 font-small text-gray-700">by : Agyll</h5>
     </div>
     <div class="bg-gray-100 rounded-lg shadow-md p-4 text-center">
       <img src="tokyoravengers.jpeg" alt="Book 4" class="w-32 h-44 object-cover mx-auto rounded" />
       <h3 class="mt-4 font-medium text-gray-700">Tokyo Ravengers</h3>
-      <h5 class="mt-6 font-small text-gray-700">by : Nopall</h5>
+      <h5 class="mt-6 font-small text-gray-700">by : Rasya</h5>
     </div>
   </div>
 </section>
